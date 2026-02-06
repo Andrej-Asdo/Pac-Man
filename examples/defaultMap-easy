@@ -1,0 +1,38 @@
+2
+35 12
+39 17
+41 17
+62 30
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+x..........B...........x         x.................B.........x
+x.xxxxxxxxx.xxxxxxxxxx.x         x.xxxxxxxxx.xxxxxxxxxxxxxxx.x
+x.x       x.x        x.x         x.x       x.x             x.x
+x.x       x.x        x.x         x.x       x.x             x.x
+x.x       x.x        x.x         x.x       x.x             x.x
+x.xxxxxxxxx.xxxxxxxxxx.xxxxxxxxxxx.xxxxxxxxx.xxxxxxxxxxxxxxx.x
+x................G..........xxxx...................B.........x
+x.xxxxxxxxxxxxxxxxxxxx.xxxx.xxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxx.x
+x.x                  x.x  x......x                         x.x
+x.x                  x.x  xxxxxx.xxxxxxxxx         xxxxxxxxx.x
+x.x                  x.x      xx.xxxxx...x         x.........x
+x.xxxxxxxxxxxxxxxxxxxx.x      x........x.xxxxxxxxxxx.xxxxxxxxx
+x..........B...........x  xxxxx.xxxxxxxx.xxxxxxxxxxx.x       x
+x.xxxxxxxxxxxxxxxxxxxx.x  x..........................x       x
+x..x                 x.xxxx.xxxxxxxxxxxxxEEExxxxxxx..xxxxxxxxx
+xx.x                 x.............x              x.......G.xx
+xT.x                 x.xxxxxx.xxxxxx              xxxxxxxxx.Tx
+xx.x                 x.x    x.x    x              x.........xx
+x..x                 x.x    x.xxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxx
+x.xxxxxxxxxxxxxxxxxxxx.x    x.x..............................x
+x......G...............x    x.x.xxxxxxxxxxx.xxxxxxxxxxxxxxxx.x
+x.xxxxxxxxxxxxxxxxxxxx.x    x.x.xxxxxxxxxxx.xxxxxxxxxxxxxxxx.x
+x.x                  x.x    x......................B.........x
+x.x                  x.x    x.xxxxxxxxxxxxx.xxxxxxxxxxxxxxxx.x
+x.xxxxxxxxxxxxxxx    x.x    x.x           x.x              x.x
+x..........B....x    x.x    x.x           x.x              x.x
+xxxxxxxxxxxxxxx.xxxxxx.xxxxxx.xxxxxxxxxxxxx.xxxxxxxxxxxxxxxx.x
+x.........................................................G..x
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+0
+3
+10
